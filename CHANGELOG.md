@@ -2,6 +2,11 @@
 
 Same entries as the [Nexus page](https://www.nexusmods.com/eldenring/mods/11158). Newest first.
 
+## 1.0.6
+
+- Fixed: an upgraded Ash of several spirits (+1 to +10) counts as one ash for the limits, and using its item again dismisses all of its spirits. Nexus report.
+- Update: replace the DLL; your INI can stay.
+
 ## 1.0.5
 
 - Fixed: every extra ash pays its FP or HP once and uses up consumable ashes, like the first one (Lord of Ashes boxes no longer stay full). Nexus report.
