@@ -2,6 +2,13 @@
 
 Same entries as the [Nexus page](https://www.nexusmods.com/eldenring/mods/11158). Newest first.
 
+## 1.0.7
+
+- Fixed: ashes stopped following you for the rest of the session (also through boss fog walls) after one failed warp, for example after a lift or a teleport trap.
+- Fixed: after an internal error the mod now hands summons and dismissals fully back to the game, so no ash is left behind.
+- Changed: the log (only written with logging on) starts a new file past 4 MB and no longer repeats the same line.
+- Update: replace the DLL; your INI can stay.
+
 ## 1.0.6
 
 - Fixed: an upgraded Ash of several spirits (+1 to +10) counts as one ash for the limits, and using its item again dismisses all of its spirits. Nexus report.
