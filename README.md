@@ -14,6 +14,8 @@ The same code ships in two ways:
   static library that NativeTweaks links in and configures from its in-game
   menu.
 
+If you already use NativeTweaks, you can use its included version without installing this DLL. If you load the standalone DLL alongside NativeTweaks, the built-in copy stays off.
+
 Supported game versions: Elden Ring 1.17.2 (eldenring.exe 2.7.2.0 and the
 Japanese 2.7.2.1), 1.17.1 (2.7.1.0 and the Japanese 2.7.1.1) and 1.17
 (2.7.0.0), PC. On any other version the DLL leaves the game untouched.
