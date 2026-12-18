@@ -1,9 +1,9 @@
 # Multiple Spirit Ashes
 
+**Multiple Spirit Ashes 1.0.7** · [Download ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-ER-1.17-1.17.1-1.17.2.zip) · [Compatibility ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-Compatibility-ER-1.17-1.17.1-1.17.2.zip) · [Source](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.7) · [Release notes](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11158?tab=files)
+
 An Elden Ring mod that lets you summon several different spirit ashes at the
-same time and dismiss them one by one. Download and player instructions are on
-[Nexus Mods](https://www.nexusmods.com/eldenring/mods/11158); this repository
-has the source.
+same time and dismiss them one by one. See the [player guide](standalone/README.md) for setup and controls.
 
 The same code ships in two ways:
 
