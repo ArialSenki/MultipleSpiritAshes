@@ -1,12 +1,10 @@
 # Release history / Historial de versiones
 
-**2026-12-20** · [Mod directory / Catálogo](https://github.com/ArialSenki)
+[All projects / Todos los proyectos](https://github.com/ArialSenki/ArialSenki/blob/main/HISTORY.md) · 2026-12-20
 
-Click a date to open the corresponding Nexus file list or GitHub release. **Archive** marks retired files. A dash means I found no matching entry on that platform. I group variants under the same version. Matching numbers do not guarantee identical files.
+**Version** opens the source tag or, where marked †, a commit that identifies the build. **Dates** open the Nexus file list or GitHub release. Archived files are for reference. A dash means no matching listing was found.
 
-Pulsa una fecha para abrir la lista de archivos de Nexus o la publicación de GitHub. **Archive** indica archivos retirados. Un guion indica que no encontré una publicación equivalente en esa plataforma. Agrupo las variantes de una misma versión. Las fechas pueden diferir entre plataformas y los archivos pueden ser distintos.
-
-[All projects / Todos los proyectos](https://github.com/ArialSenki/ArialSenki/blob/main/HISTORY.md)
+**Versión** abre la etiqueta del código o, si lleva †, un cambio que identifica esa versión. **Las fechas** abren los archivos de Nexus o la publicación en GitHub. Un guion indica que no consta en esa plataforma. Las variantes de una misma versión se agrupan en una fila.
 
 ## Multiple Spirit Ashes
 
@@ -14,13 +12,13 @@ Pulsa una fecha para abrir la lista de archivos de Nexus o la publicación de Gi
 
 | Version / Versión | Nexus Mods | GitHub Releases |
 | --- | --- | --- |
-| `1.0.7` | [2026-12-06](https://www.nexusmods.com/eldenring/mods/11158?tab=files) | [2026-12-06](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) |
-| `1.0.6` | [2026-12-04 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-12-04](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.6) |
-| `1.0.5` · [Source tag](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.5) | [2026-11-24 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
-| `1.0.4` | [2026-11-08 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-11-08](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.4) |
-| `1.0.3` | [2026-11-08 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-11-08](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.3) |
+| [`1.0.7`](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.7) | [2026-12-06](https://www.nexusmods.com/eldenring/mods/11158?tab=files) | [2026-12-06](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) |
+| [`1.0.6`](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.6) | [2026-12-04 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-12-04](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.6) |
+| [`1.0.5`](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.5) | [2026-11-24 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
+| [`1.0.4`](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.4) | [2026-11-08 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-11-08](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.4) |
+| [`1.0.3`](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.3) | [2026-11-08 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-11-08](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.3) |
 | `1.0.1` | [2026-11-05 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
-| `1.0.0` | [2026-11-01 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-11-01](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.0) |
+| [`1.0.0`](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.0) | [2026-11-01 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | [2026-11-01](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.0) |
 | `0.1.9.0` | [2026-11-01 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
 | `0.1.8.0` | [2026-10-29 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
 | `0.1.7.0` | [2026-10-26 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |

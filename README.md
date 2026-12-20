@@ -1,29 +1,26 @@
 # Multiple Spirit Ashes
 
-[Setup and controls](standalone/README.md) · [Build](#building) · [Report a bug](https://github.com/ArialSenki/MultipleSpiritAshes/issues) · [Release history / Historial](HISTORY.md)
+**[Download 1.0.7](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-ER-1.17-1.17.1-1.17.2.zip)** · [Compatibility ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-Compatibility-ER-1.17-1.17.1-1.17.2.zip) · [Español](README.es.md) · [Setup and controls](standalone/README.md) · [Version history](HISTORY.md)
 
-**Solo sin conexión, con Easy Anti-Cheat desactivado.** Si ya tienes NativeTweaks, puedes activar las invocaciones desde su menú sin instalar otra DLL.
+Summon several spirits in Elden Ring and dismiss them one at a time. For example, summon the wolves and then the jellyfish. Use the jellyfish ashes again to dismiss just the jellyfish with the default settings.
 
-**Multiple Spirit Ashes 1.0.7** · [Download ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-ER-1.17-1.17.1-1.17.2.zip) · [Compatibility ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-Compatibility-ER-1.17-1.17.1-1.17.2.zip) · [Source](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.7) · [Release notes](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11158?tab=files)
+**Offline only, with Easy Anti-Cheat disabled.** On PC, the same DLL supports 1.17, 1.17.1 and 1.17.2, including the Japanese 1.17.1 and 1.17.2 executables. The [player guide](standalone/README.md) distinguishes in-game tests from file checks.
 
-An Elden Ring mod that lets you summon several different spirit ashes at the
-same time and dismiss them one by one. See the [player guide](standalone/README.md) for setup and controls.
+## Choose a download
 
-The same code ships in two ways:
+| Already using… | Use |
+| --- | --- |
+| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks) r135 or later | **Vanilla Settings → Spirit Ashes**. Loading the standalone DLL disables the built-in copy. |
+| The usual game HUD | [Standard ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-ER-1.17-1.17.1-1.17.2.zip) for compact rows with each spirit’s name and HP. |
+| Another mod that changes the spirit panel | [Compatibility ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-Compatibility-ER-1.17-1.17.1-1.17.2.zip) to keep the original HUD. |
 
-- **`MultipleSpiritAshes.dll`** (the standalone mod, built from `standalone/`),
-  configured by `MultipleSpiritAshes.ini` next to the DLL. Its player README
-  is [standalone/README.md](standalone/README.md).
-- **Inside [NativeTweaks](https://github.com/ArialSenki/NativeTweaks)**, as a
-  static library that NativeTweaks links in and configures from its in-game
-  menu.
+The two standalone DLLs in 1.0.7 are identical. The Compatibility INI sets `HudRows=false`. Check the setting if you reuse an older INI.
 
-If you already use NativeTweaks, you can use its included version without installing this DLL. If you load the standalone DLL alongside NativeTweaks, the built-in copy stays off.
+1. Back up your save and configuration. Install one archive with MO2 Revamped, choose **Use standard MO2 layout**, enable the mod and run the game through MO2.
+2. For other loaders, follow [Installation](standalone/README.md#installation). Keep `MultipleSpiritAshes.dll` and `MultipleSpiritAshes.ini` together. Set `MaxActiveAshes` to limit summons, or `RepeatSameAsh=true` to summon another copy when reusing an ash.
+3. To uninstall, close the game and disable the mod or remove that DLL and INI. Keep a backup before changing a modded save.
 
-Supported game versions: Elden Ring 1.17.2 (eldenring.exe 2.7.2.0 and the
-Japanese 2.7.2.1), 1.17.1 (2.7.1.0 and the Japanese 2.7.1.1) and 1.17
-(2.7.0.0), PC. On any other version the DLL leaves the game untouched.
-Offline only, with Easy Anti-Cheat disabled.
+[Release notes](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11158?tab=files) · [Report a problem](https://github.com/ArialSenki/MultipleSpiritAshes/issues) · [Build from source](#building)
 
 ## How it works, briefly
 
@@ -81,7 +78,7 @@ from crates.io; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 ## Downloads and changelog
 
-The latest build is also on the [Releases](https://github.com/ArialSenki/MultipleSpiritAshes/releases/latest) page. [CHANGELOG.md](CHANGELOG.md) lists every version, as on Nexus.
+Use the [version index](HISTORY.md) for GitHub and Nexus listings and the [changelog](CHANGELOG.md) for the changes described in this repository.
 
 ## License
 
