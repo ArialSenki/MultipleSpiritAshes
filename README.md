@@ -1,5 +1,9 @@
 # Multiple Spirit Ashes
 
+[Setup and controls](standalone/README.md) · [Build](#building) · [Report a bug](https://github.com/ArialSenki/MultipleSpiritAshes/issues)
+
+**Solo sin conexión, con Easy Anti-Cheat desactivado.** Si ya tienes NativeTweaks, puedes activar las invocaciones desde su menú sin instalar otra DLL.
+
 **Multiple Spirit Ashes 1.0.7** · [Download ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-ER-1.17-1.17.1-1.17.2.zip) · [Compatibility ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-Compatibility-ER-1.17-1.17.1-1.17.2.zip) · [Source](https://github.com/ArialSenki/MultipleSpiritAshes/tree/v1.0.7) · [Release notes](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11158?tab=files)
 
 An Elden Ring mod that lets you summon several different spirit ashes at the
