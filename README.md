@@ -1,6 +1,6 @@
 # Multiple Spirit Ashes
 
-**[Download 1.0.7](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-ER-1.17-1.17.1-1.17.2.zip)** · [Compatibility ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-Compatibility-ER-1.17-1.17.1-1.17.2.zip) · [Español](README.es.md) · [Setup and controls](standalone/README.md) · [Version history](HISTORY.md)
+**[Download 1.0.7](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-ER-1.17-1.17.1-1.17.2.zip)** · [Compatibility ZIP](https://github.com/ArialSenki/MultipleSpiritAshes/releases/download/v1.0.7/MultipleSpiritAshes-1.0.7-Compatibility-ER-1.17-1.17.1-1.17.2.zip) · [Setup and controls](standalone/README.md) · [All 15 versions](HISTORY.md)
 
 Summon several spirits in Elden Ring and dismiss them one at a time. For example, summon the wolves and then the jellyfish. Use the jellyfish ashes again to dismiss just the jellyfish with the default settings.
 
@@ -21,6 +21,8 @@ The two standalone DLLs in 1.0.7 are identical. The Compatibility INI sets `HudR
 3. To uninstall, close the game and disable the mod or remove that DLL and INI. Keep a backup before changing a modded save.
 
 [Release notes](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11158?tab=files) · [Report a problem](https://github.com/ArialSenki/MultipleSpiritAshes/issues) · [Build from source](#building)
+
+If you report an issue, include the game build, loader, ZIP and ashes you used. If logging is on, check `overwrite\DLLs\MultipleSpiritAshes.log` in MO2. Remove personal information before posting an excerpt.
 
 ## How it works, briefly
 
@@ -72,11 +74,13 @@ The HUD tests use local files from the supported game versions. For the executab
 Swarte and contributors, with address tables added for 2.7.2.0, 2.7.2.1 and
 2.7.1.1.
 It keeps its own MIT / Apache-2.0 licenses. The rest of the dependencies come
-from crates.io; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+from crates.io. See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 ## Downloads and changelog
 
-Use the [version index](HISTORY.md) for GitHub and Nexus listings and the [changelog](CHANGELOG.md) for the changes described in this repository.
+The [version index](HISTORY.md) matches every Nexus number to its download and source. For example, Nexus `0.1.5.8` is Alpha 4 and its DLL reports `0.2.0.0`. See the [changelog](CHANGELOG.md) for the changes.
+
+I’ve kept [Multiple Spirit Ashes 0.1.5.6](https://www.nexusmods.com/eldenring/mods/11158?tab=files) on Nexus only. Those downloads include modified Elden Ring menu files (`.gfx`). I haven’t confirmed permission to redistribute the game’s original interface assets on GitHub. Starting with Alpha 3, the DLL changes the HUD in memory.
 
 ## License
 

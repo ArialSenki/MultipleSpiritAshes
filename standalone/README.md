@@ -41,7 +41,7 @@ NativeTweaks (r135 and later) already includes this mod (Vanilla Settings > Spir
 
 ### Mod Organizer 2
 
-- Install the [Elden Ring MO2 Support Plugin](https://www.nexusmods.com/eldenring/mods/11154) first, then the archive with "Use standard MO2 layout". That plugin is only confirmed with Elden Ring 1.17.1; for 1.17.2 use MO2 Revamped.
+- Install the [Elden Ring MO2 Support Plugin](https://github.com/ArialSenki/EldenRing-MO2-Support) first, then the archive with "Use standard MO2 layout". I confirmed that plugin with Elden Ring 1.17.1. For 1.17.2, use MO2 Revamped.
 
 ### Mod Engine 3 (should work)
 
