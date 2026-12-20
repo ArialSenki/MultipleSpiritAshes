@@ -1,0 +1,36 @@
+[package]
+name = "multiple-spirit-ashes"
+version = "0.1.56-alpha.3"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+eldenring = { path = "vendor/fromsoftware-rs/crates/eldenring" }
+fromsoftware-shared = { path = "vendor/fromsoftware-rs/crates/shared" }
+pelite = "0.10"
+[dependencies.windows]
+version = "0.61"
+features = [
+    "Win32_Foundation",
+    "Win32_System_Kernel",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+]
+
+[lib]
+name = "multiple_spirit_ashes"
+crate-type = ["cdylib"]
+
+[profile.release]
+# Keep the release artifact in the same shape as an ordinary development
+# build: debug info present, symbols intact. A stripped, size-minimized
+# cdylib that lives inside another process and rewrites its memory matches
+# the heuristic profile of a packed payload, and endpoint security agents
+# flag it intermittently. Keeping the symbols also makes crash triage
+# possible, which a stripped build cannot offer.
+debug = 2
+strip = "none"

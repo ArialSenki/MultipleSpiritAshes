@@ -1,0 +1,2 @@
+# Archive portable: Cargo.lock pins registry dependencies.
+# Run cargo fetch on a PC with Internet before building.
