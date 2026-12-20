@@ -1,6 +1,6 @@
 # Multiple Spirit Ashes
 
-[Setup and controls](standalone/README.md) · [Build](#building) · [Report a bug](https://github.com/ArialSenki/MultipleSpiritAshes/issues)
+[Setup and controls](standalone/README.md) · [Build](#building) · [Report a bug](https://github.com/ArialSenki/MultipleSpiritAshes/issues) · [Release history / Historial](HISTORY.md)
 
 **Solo sin conexión, con Easy Anti-Cheat desactivado.** Si ya tienes NativeTweaks, puedes activar las invocaciones desde su menú sin instalar otra DLL.
 
