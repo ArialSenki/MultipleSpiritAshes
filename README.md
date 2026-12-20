@@ -63,9 +63,7 @@ The output goes to `%LOCALAPPDATA%\MultipleSpiritAshes-standalone-build` (and
 `NativeTweaks-msa-build` for the library). See the top of `build.cmd` for the
 environment variables it accepts.
 
-Some HUD tests need game files that can't be redistributed. Copy the
-`01_000_fe.gfx` movies into `test-gfx\` as described in `src/hud_movie.rs`, or
-those tests are skipped.
+The HUD tests use local files from the supported game versions. For the executable checks, set `MSA_TEST_EXE_DIR` or use `test-gfx\exe` with the folders listed in [hud.rs](src/hud.rs). The version test fails if an executable is missing. For the interface tests, provide the `01_000_fe.gfx` samples listed in [hud_movie.rs](src/hud_movie.rs). Missing samples can produce a skip message inside a passing test. Keep game files out of the repository.
 
 ## Third-party code
 

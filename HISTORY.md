@@ -27,3 +27,9 @@
 | `0.1.5.8` | [2026-10-24 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
 | `0.1.5.7` | [2026-10-20 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
 | `0.1.5.6` | [2026-09-28 (archive)](https://www.nexusmods.com/eldenring/mods/11158?tab=files&category=archived) | — |
+
+## Installation notes by version / Instalación por versión
+
+The **1.0.6** ZIPs distinguish MO2 Revamped from the original Mod Organizer 2. The README in the source tag predates that clarification. For Elden Ring 1.17.2, see [MO2 Revamped setup](standalone/README.md#installation). In all five GitHub releases, the two archives for the same version contain the same DLL. The Compatibility INI uses `HudRows=false`.
+
+Los ZIP de la **1.0.6** aclaran los pasos para MO2 Revamped y para el MO2 original. La guía dentro de la etiqueta de código es anterior a esa aclaración. Si juegas en 1.17.2, sigue la [guía de instalación](README.es.md#instalación-y-configuración). En cada una de las cinco publicaciones de GitHub, la DLL es idéntica en ambas variantes. El INI de compatibilidad usa `HudRows=false`.
